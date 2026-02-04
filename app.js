@@ -4,14 +4,13 @@ const videoPlayer = document.getElementById("videoPlayer");
 
 const videos = {
     chocolat: [
-        { name: "Chocolat Noir", url: "TON_LIEN_VIDEO_1" },
-        { name: "Chocolat Lait", url: "TON_LIEN_VIDEO_2" },
-        { name: "Chocolat Blanc", url: "TON_LIEN_VIDEO_3" }
+        { name: "Chocolat DRY", url: "TON_LIEN_VIDEO_1" },
+        { name: "Chocolat FROZEN", url: "TON_LIEN_VIDEO_2" },
+        { name: "Chocolat STATIC", url: "TON_LIEN_VIDEO_3" }
     ],
     salade: [
-        { name: "Salade César", url: "TON_LIEN_VIDEO_4" },
-        { name: "Salade Grecque", url: "TON_LIEN_VIDEO_5" },
-        { name: "Salade Fruit", url: "TON_LIEN_VIDEO_6" }
+        { name: "Salade AMNESIA", url: "TON_LIEN_VIDEO_4" },
+    
     ]
 };
 
